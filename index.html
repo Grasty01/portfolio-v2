@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
     <title>Mon profil Développeur</title>
   </head>
   <body>
@@ -55,7 +61,7 @@
         <h2>Mes projets récents</h2>
 
         <ul>
-          <li>
+          <li class="projects-title">
             <h3>Portfolio Personnel</h3>
             <p>
               Conception de ma vitrine professionnelle pour mettre en valeur mon
@@ -63,13 +69,13 @@
               d'une page web, la hiérarchie stricte des titres et l'optimisation
               de l'accessibilité native pour les moteurs de recherche.
             </p>
-            <ul>
+            <ul class="projects-techno">
               <li>HTML</li>
               <li>CSS</li>
             </ul>
           </li>
 
-          <li>
+          <li class="projects-title">
             <h3>Page de vente</h3>
             <p>
               Intégration d'une page de capture moderne et épurée pour un
@@ -78,14 +84,14 @@
               expérience utilisateur fluide sur tous les types d'écrans (mobiles
               et ordinateurs).
             </p>
-            <ul>
+            <ul class="projects-techno">
               <li>HTML</li>
               <li>CSS</li>
               <li>Flexbox</li>
             </ul>
           </li>
 
-          <li>
+          <li class="projects-title">
             <h3>Blog HTML/CSS</h3>
             <p>
               Mise en page complexe d'un blog technique structuré avec une zone
@@ -94,7 +100,7 @@
               combinée de CSS Grid pour le layout global et de balises
               sémantiques dédiées.
             </p>
-            <ul>
+            <ul class="projects-techno">
               <li>HTML</li>
               <li>CSS 3</li>
               <li>Grid</li>
@@ -107,7 +113,7 @@
       <form action="#" method="POST">
         <h2>Laissez-moi un message</h2>
 
-        <fieldset>
+        <fieldset class="personal-info">
           <legend>Vos informations</legend>
           <div>
             <label for="name">Nom</label>
@@ -140,11 +146,12 @@
               id="message"
               required
               minlength="25"
+              placeholder="Votre message..."
             ></textarea>
           </div>
         </fieldset>
 
-        <button type="submit">Envoyer</button>
+        <button type="submit">Envoyer le message</button>
       </form>
     </main>
 
